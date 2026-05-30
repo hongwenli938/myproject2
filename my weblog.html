@@ -223,7 +223,7 @@
                     <div>
                         <h2 style="font-size: 2rem; margin-bottom: 5px;">李虹汶</h2>
                         <p style="font-size: 1.2rem; color: #555;">计算机科学与技术专业</p>
-                        <p style="margin-top: 10px; max-width: 600px;">热爱创造，喜欢将代码转化为实实在在的物理产品。在这门课程中，我学习了3D打印、电子焊接、嵌入式开发和PCB设计等技能，从一个纯软件开发者逐渐成长为能够独立完成硬件项目的创客。</p>
+                        <p style="margin-top: 10px; max-width: 600px;">学号2024112601，热爱创造，喜欢将代码转化为实实在在的物理产品。在这门课程中，我学习了3D打印、电子焊接、嵌入式开发和PCB设计等技能，从一个纯软件开发者逐渐成长为能够独立完成硬件项目的创客。</p>
                     </div>
                 </div>
             </div>
@@ -394,42 +394,48 @@
             </div>
         </div>
 
-        <!-- 期末项目 - 国际象棋计时器（完全重写） -->
+<!-- 期末项目（已更新） -->
         <div id="final" class="section">
             <h2>✨ 期末创新项目</h2>
-            <img src="pic/国际象棋计时器总览.jpg" alt="国际象棋计时器总览" class="section-big-image">
-            
-            <div class="thought-box">
-                期末项目是这门课程的终极挑战。我们五人团队决定制作一个专业级的国际象棋计时器，这是一个将本学期学到的所有技能——PCB设计、电子焊接、嵌入式编程和3D打印完美融合的项目。通过这个项目，我真正实现了从"代码"到"实物"的完整闭环。
-            </div>
-            
+            <h3 style="margin-bottom: 25px; font-size: 1.5rem; color: #342b3d;">🤖 项目名称：国际象棋计时器</h3>
             <div class="card-grid">
                 <div class="card">
-                    <h3>♟️ 项目名称：国际象棋计时器</h3>
-                    <img src="pic/国际象棋计时器成品.jpg" alt="国际象棋计时器最终成品" style="width:100%; border-radius:16px; margin:15px 0;">
-                    <p>一款符合国际棋联标准的专业国际象棋计时器，支持标准计时、费舍尔加时制、延时制和读秒制四种主流比赛模式。采用经典的双屏独立显示设计，配备三个物理按键，操作简单直观，适合从入门到专业的所有棋手使用。</p>
+                    <h3>⚙️ 硬件系统调试</h3>
+                    <img src="pic/2d22507b36669d783846dadefb80fcaf.jpg" alt="硬件系统调试" style="width:100%; border-radius:16px; margin:15px 0;">
+                    <p>连接Arduino主控板、各类传感器和执行器，进行硬件系统联调测试</p>
                 </div>
                 <div class="card">
-                    <h3>🔧 技术亮点</h3>
-                    <img src="pic/国际象棋计时器技术亮点.jpg" alt="国际象棋计时器技术亮点" style="width:100%; border-radius:16px; margin:15px 0;">
-                    <p>采用STM32F103C8T6微控制器作为核心，配备两个0.96寸OLED显示屏实现独立计时。我们自主设计了完整的PCB电路板，使用3D打印制作了一体化外壳。软件上实现了毫秒级精确计时、低功耗休眠和参数永久保存功能。</p>
+                    <h3>✏️ 设计草图绘制</h3>
+                    <img src="pic/f4b782972507f594a2f1c47698b9bf3f.jpg" alt="设计草图绘制" style="width:100%; border-radius:16px; margin:15px 0;">
+                    <p>手绘机械结构和电路原理图，进行初步设计构思和方案讨论</p>
                 </div>
                 <div class="card">
-                    <h3>🎥 完整演示视频</h3>
-                    <div class="video-placeholder">▶ 点击播放完整演示</div>
-                    <p>展示了计时器的全部功能：包括模式选择、自定义时间设置、比赛过程中的计时切换、自动加时功能，以及暂停、继续和重置操作。演示了在快棋、慢棋和闪电战等不同比赛场景下的使用效果。</p>
+                    <h3>🖨️ 3D结构设计</h3>
+                    <img src="pic/4594d8cdbfe8c38fb8c3ef7d9dca9b28.jpg" alt="3D结构设计" style="width:100%; border-radius:16px; margin:15px 0;">
+                    <p>使用Fusion 360进行机械结构建模，设计项目的外壳和支架</p>
+                </div>
+                <div class="card">
+                    <h3>🔌 电路焊接组装</h3>
+                    <img src="pic/31f5bb14bc80de6ac1f286a5341e2cf2.jpg" alt="电路焊接组装" style="width:100%; border-radius:16px; margin:15px 0;">
+                    <p>对各个原件在面包板上进行连接</p>
+                </div>
+                <div class="card">
+                    <h3>💻 软件编程开发</h3>
+                    <img src="pic/7bafd461a0386f0e26b735a6ebe2c58f.jpg" alt="软件编程开发" style="width:100%; border-radius:16px; margin:15px 0;">
+                    <p>测量如何对建模进行打孔</p>
                 </div>
             </div>
 
             <h3 style="margin: 30px 0 15px;">🌟 期末团队</h3>
             <div class="team-grid">
-                <div class="team-member"><span class="member-avatar">李</span> 李虹汶 · 嵌入式编程/逻辑设计</div>
-                <div class="team-member"><span class="member-avatar">何</span> 何俊华 · 3D建模/外壳设计</div>
-                <div class="team-member"><span class="member-avatar">李</span> 李成加 · PCB设计/电路焊接</div>
-                <div class="team-member"><span class="member-avatar">罗</span> 罗一航 · 功能测试/用户体验</div>
-                <div class="team-member"><span class="member-avatar">李</span> 李纪彤 · UI设计/文档整理</div>
+                <div class="team-member"><span class="member-avatar">李</span> 李虹汶 </div>
+                <div class="team-member"><span class="member-avatar">何</span> 何俊华 </div>
+                <div class="team-member"><span class="member-avatar">李</span> 李成加</div>
+                <div class="team-member"><span class="member-avatar">罗</span> 罗一航 </div>
+                <div class="team-member"><span class="member-avatar">李</span> 李纪彤</div>
             </div>
         </div>
+
 
         <!-- 课程总结 -->
         <div class="section">
